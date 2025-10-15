@@ -1,0 +1,32 @@
+.input_container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+
+  .input_field_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .input_field_label {
+    font-size: 14px;
+    color: #000;
+  }
+
+  .input_field {
+    border: 1px solid #bcb9b9;
+    padding: 8px 16px;
+    border-radius: 8px;
+    width: 100%;
+
+    &[type="color"] {
+      padding: 2px;
+    }
+  }
+
+  .input_field_error {
+    color: red;
+    font-size: 12px;
+  }
+}

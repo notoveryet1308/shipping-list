@@ -1,0 +1,35 @@
+.select_container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .select_field_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .select_field_label {
+    font-size: 14px;
+    color: #000;
+  }
+
+  .select_field {
+    border: 1px solid #bcb9b9;
+    padding: 8px 16px;
+    border-radius: 4px;
+
+    &:has(.placeholder_option:checked) {
+      color: #6b7280;
+    }
+  }
+
+  .placeholder_option {
+    color: #6b7280;
+  }
+
+  .select_field_error {
+    color: red;
+    font-size: 12px;
+  }
+}
